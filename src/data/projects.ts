@@ -14,8 +14,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     image: '/src/assets/images/project_prepai_showcase_1795248929151.jpg',
     imageAlt: 'PrepAI mobile application showcase displaying resume analytics and voice waveform UI',
     // Upload recording to public/videos/prepai-demo.mp4 and set video: '/videos/prepai-demo.mp4'
-    video: undefined,
-    videoDuration: undefined,
+    video: /videos/https://github.com/user-attachments/assets/d9e16779-0fc1-4acd-a5a3-a200e3fc85ea,
+    videoDuration: 2:03,
     demoAvailable: true,
     problemSolved:
       'Helps students evaluate how well their resumes align with job descriptions and practice structured voice mock interviews.',
@@ -67,8 +67,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     thumbnail: '/src/assets/images/project_talktime_showcase_1795248928875.jpg',
     image: '/src/assets/images/project_talktime_showcase_1795248928875.jpg',
     imageAlt: 'TalkTime architecture visualization showing two devices exchanging encrypted WebSocket messages',
-    video: undefined,
-    videoDuration: undefined,
+    video: /videos/https://github.com/user-attachments/assets/31d31bdc-e143-4eed-8b29-8da232fb48e8,
+    videoDuration: 2:43,
     demoAvailable: true,
     problemSolved:
       'Delivers low-latency bidirectional 1-to-1 messaging with durable relational history and verified user identity without HTTP polling.',
@@ -132,8 +132,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     thumbnail: '/src/assets/images/project_quizint_showcase_1795250500204.jpg',
     image: '/src/assets/images/project_quizint_showcase_1795250500204.jpg',
     imageAlt: 'QuizInt Material 3 mobile application displaying an algorithms countdown quiz screen',
-    video: undefined,
-    videoDuration: undefined,
+    video: /videos/https://github.com/user-attachments/assets/7142fde7-368c-4228-a664-2803da01db25,
+    videoDuration: 4:16,
     demoAvailable: true,
     problemSolved:
       'Keeps LLM API keys off mobile clients while preventing malformed generative AI JSON responses from crashing quiz UIs.',
