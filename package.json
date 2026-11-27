@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node ./node_modules/tsx/dist/cli.mjs server.ts",
     "build:client": "node ./node_modules/vite/bin/vite.js build",
-    "build:server": "node ./node_modules/esbuild/bin/esbuild server.ts --platform=node --packages=external --format=esm --outfile=server.js",
+    "build:server": "esbuild server.ts --platform=node --packages=external --format=esm --outfile=server.js",
     "build": "npm run build:client && npm run build:server",
     "start": "NODE_ENV=production node server.js",
     "preview": "node ./node_modules/vite/bin/vite.js preview",
