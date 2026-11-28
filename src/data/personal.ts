@@ -31,7 +31,7 @@ export const PERSONAL_INFO = {
     sde: {
       title: 'Software Development / Java Backend',
       subtitle: 'Java, Spring Boot, WebSockets, Hibernate/JPA, MySQL, Flutter & DSA',
-      filename: 'Vishnu_Varma_SDE_Java_Backend_Resume.pdf',
+      filename: 'SDE.pdf',
       url: '/resumes/SDE.pdf',
     },
     cloud: {
