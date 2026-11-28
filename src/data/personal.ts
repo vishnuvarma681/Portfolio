@@ -37,8 +37,8 @@ export const PERSONAL_INFO = {
     cloud: {
       title: 'Cloud & DevOps Engineering',
       subtitle: 'Microsoft Azure, Terraform, Docker, GitHub Actions CI/CD & Azure AI',
-      filename: 'Vishnu_Varma_Cloud_DevOps_Resume.pdf',
-      url: '/resumes/Vishnu_Varma_Cloud_DevOps_Resume.pdf',
+      filename: 'Cloud_DevOps.pdf',
+      url: '/resumes/Cloud_DevOps.pdf',
     },
   },
 };
