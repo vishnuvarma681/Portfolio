@@ -27,12 +27,9 @@ export function CodeConsistencySection({
     : [];
 
   const featuredRepoNames = new Set([
-    'PrepAI',
-    'TalkTimeBackend',
-    'TalkTime',
-    'QuizInt_Backend',
-    'QuizInt',
-    'devops-assessment',
+    'PrepAI',,
+    'TalkTime',,
+    'QuizInt',,
   ]);
 
   const repos = (github?.repos || [])
