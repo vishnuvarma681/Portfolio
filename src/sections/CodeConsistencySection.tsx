@@ -64,7 +64,7 @@ export function CodeConsistencySection({
 
       {error && (
         <p role="alert" className="mt-4 text-xs text-amber-700 dark:text-amber-400">
-          {error} (showing verified snapshot data).
+          {error}
         </p>
       )}
 
